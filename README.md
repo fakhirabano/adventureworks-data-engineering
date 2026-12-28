@@ -107,3 +107,7 @@ Empty `dbo.Result` before running the package again, because each run adds rows.
 ## Data
 
 The SSIS exercise uses Microsoft's [AdventureWorks sample database](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure). The Hive and Pig exercise uses order and employee CSV files supplied with the course, which are not included. To run the scripts, put both files in a folder named `adventureworks`, then run `hive/create_tables.hql` once before `hive/sales_analysis.hql`.
+
+## Use of AI tools
+
+I used AI tools to help fix queries, resolve errors and work through problems in the pipeline, and to prepare this documentation. I reviewed the results and take responsibility for my contributions.
